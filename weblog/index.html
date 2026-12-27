@@ -1,68 +1,141 @@
-<!DOCTYPE html> <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-<head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-width,initial-scale=1" />
+<!DOCTYPE html>
 
-<title>Title</title>
-<meta name="description"
-content="Description"
-/>
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head> <meta charset="utf-8"/> <meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Svetcov Endodontics | Oakland Gardens, NY</title>
+<meta content="Oakland Gardens Endodontists Steven D. Svetcov, DDS and Spencer A. Svetcov, DDS are premier providers of Endodontic care and root canal therapy in the Oakland Gardens, Queens and Long Island areas." name="description"/>
+<!--https://icons8.com/icons/set/tooth-->
+<link href="data:image/png;base64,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" rel="icon" type="image/png"/>
+<!--sideload style--> <!--<link rel="stylesheet" media="projection" href="./style.css" />-->
+<style>
 
-<link rel="icon" type="image/svg+xml"
-href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'><rect style='fill:#FF3010' width='16' height='16' x='0' y='0' /></svg>"
-/>
+:root{--navy:#102f47;--deep:#0a2438;--blue:#134568;--teal:#81c8c5;--cream:#f7f5ef;--ink:#17374a;--muted:#647582;--line:#dce4e6}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}a{color:inherit}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #48b5bd;outline-offset:4px}.skip-link{position:absolute;top:-100px;left:12px;background:white;padding:12px;z-index:200}.skip-link:focus{top:12px}.top-alert{background:#0b293e;color:#fff;font-size:.82rem}.alert-inner{max-width:1440px;margin:auto;display:flex;justify-content:center;align-items:center;gap:1.25rem;padding:.55rem 2rem;position:relative;text-align:center}.alert-inner a{color:#b9e4e1;text-decoration:none;font-weight:700}.alert-inner button{position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);background:transparent;color:white;border:0;font-size:1.5rem}.site-header{height:84px;padding:0 clamp(1.25rem,5vw,5rem);display:flex;align-items:center;gap:2rem;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 18px #0d304414}.brand{display:flex;gap:.8rem;align-items:center;text-decoration:none;color:var(--navy);line-height:1}.brand-mark{width:42px;height:42px;border:1.5px solid var(--blue);border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:1.75rem;font-style:italic}.brand strong{display:block;letter-spacing:.19em;font-size:1.1rem}.brand small{display:block;letter-spacing:.28em;font-size:.61rem;margin-top:.4rem}.desktop-nav{display:flex;align-items:center;gap:clamp(.8rem,1.7vw,2rem)}.desktop-nav a{font-size:.82rem;font-weight:650;text-decoration:none;color:#3c5665;white-space:nowrap}.desktop-nav a:hover,.footer-main a:hover{color:#229a9c}.header-call{background:var(--navy);color:#fff;text-decoration:none;padding:.8rem 1.2rem;border-radius:4px;font-size:.8rem;white-space:nowrap;font-weight:700}.menu-toggle{display:none;border:0;background:transparent;padding:.5rem}.menu-toggle span{display:block;width:25px;height:2px;background:var(--navy);margin:5px}.mobile-nav{background:white;position:sticky;top:84px;z-index:49;padding:1rem 1.5rem;box-shadow:0 12px 20px #0d304422}.mobile-nav[hidden]{display:none}.mobile-nav a{display:block;text-decoration:none;padding:.7rem;border-bottom:1px solid var(--line)}.hero{background:linear-gradient(120deg,#0b2a41,#164761 72%,#1d5367);color:#fff;min-height:610px;position:relative;overflow:hidden;display:flex;align-items:center;padding:5rem clamp(1.5rem,7vw,8rem) 6.5rem}.hero-inner{position:relative;z-index:2;max-width:850px}.hero-eyebrow,.kicker{font-size:.75rem;letter-spacing:.18em;font-weight:750;color:#a7d8d6}.eyebrow-line{display:inline-block;width:28px;height:1px;background:#a7d8d6;vertical-align:middle;margin-right:10px}.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.9rem,5.4vw,5.7rem);line-height:1.11;letter-spacing:-.035em;font-weight:400;margin:1.5rem 0}.hero h1 em{font-weight:400;color:#b2dfd8}.hero-description{font-size:clamp(1rem,1.45vw,1.2rem);line-height:1.75;color:#d6e7ed;max-width:620px}.hero-actions,.section-actions,.contact-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:1rem;text-decoration:none;font-weight:700;font-size:.88rem;border-radius:4px;padding:.95rem 1.35rem;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-light{background:#e6f3ee;color:#10344a}.btn-ghost{border:1px solid #ffffff80;color:white}.btn-primary{background:var(--navy);color:#fff}.btn-outline{border:1px solid #93abb5;color:var(--navy)}.hero-highlights{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin-top:3.6rem;color:#d5e8eb;font-size:.8rem}.hero-highlights span:before{content:'✓';color:#9bd5c7;margin-right:.6rem}.hero-decoration{position:absolute;right:2%;top:0;width:min(42vw,560px);height:100%;opacity:.22;pointer-events:none}.tooth-sketch svg{width:100%;height:100%;object-fit:contain}.ring{position:absolute;border:1px solid #d7f5f2;border-radius:50%;inset:0}.ring-two{inset:13%}.ring-three{inset:27%}.scroll-cue{position:absolute;bottom:2rem;left:clamp(1.5rem,7vw,8rem);color:#c7e4e4;font-size:.68rem;letter-spacing:.15em;text-decoration:none}.scroll-cue span{font-size:1.1rem;margin-left:.6rem}.quick-info{display:grid;grid-template-columns:1.5fr 1fr 1.4fr 1fr;background:white;box-shadow:0 14px 34px #143e4b0c;padding:1.3rem clamp(1.5rem,5vw,5rem);gap:1.5rem}.quick-info>div{display:flex;flex-direction:column;gap:.2rem;padding-left:1.3rem;border-left:1px solid var(--line)}.quick-info>div:first-child{border-left:0;padding-left:0}.info-label{font-size:.64rem;font-weight:800;letter-spacing:.16em;color:#718895}.quick-info strong,.quick-info a{font-size:.86rem;color:var(--navy);text-decoration:none;font-weight:650}.quick-info strong span{color:#a5b2b7}.content-section{padding:clamp(4rem,7vw,7rem) clamp(1.5rem,7vw,8rem);scroll-margin-top:85px}.content-section:nth-of-type(even){background:#fff}.section-heading{max-width:760px;margin-bottom:2.4rem}.section-heading:before{content:'';display:block;width:43px;height:3px;background:#62aaa9;margin-bottom:1.3rem}.section-heading h2{font-family:Georgia,serif;font-size:clamp(2.25rem,4vw,3.7rem);line-height:1.14;letter-spacing:-.035em;font-weight:400;margin:0 0 .75rem;color:var(--navy)}.section-subtitle{font-size:1.06rem;color:#667d87;margin:0}.welcome-columns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem)}.prose-panel h3{font-family:Georgia,serif;font-weight:400;font-size:1.65rem;color:var(--navy);margin:0 0 1rem}.prose-panel p{font-size:.98rem;line-height:1.85;color:#506775;margin:.8rem 0}.section-actions{margin-top:2.2rem}.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}.info-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1.6rem 1.65rem;box-shadow:0 7px 25px #153d4b07;position:relative;transition:transform .2s,box-shadow .2s}.info-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #153d4b12}.info-card:before{content:'';display:block;width:28px;height:2px;background:#67b2b0;margin-bottom:1.2rem}.info-card h3{font-family:Georgia,serif;font-weight:400;font-size:1.35rem;line-height:1.3;color:var(--navy);margin:0 0 .75rem}.info-card ul{padding:0;list-style:none;margin:0}.resource-item{border-top:1px solid #edf0ef;padding:.7rem 0;color:#536d7a;font-size:.9rem}.resource-item:first-child{border-top:0}.resource-item:before{content:'→';color:#4eaaa8;margin-right:.7rem}#patients-and-referring-doctors .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#meet-the-team .card-grid{grid-template-columns:repeat(5,minmax(0,1fr))}#meet-the-team .info-card{min-height:155px}#meet-the-team .info-card h3{font-size:1.22rem}#instructions-facts-and-common-questions .card-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.contact-band{background:linear-gradient(110deg,#123b54,#1b5969);color:#fff;padding:4rem clamp(1.5rem,7vw,8rem);display:flex;justify-content:space-between;align-items:center;gap:2rem}.contact-band h2{font:400 clamp(2rem,3.4vw,3.2rem)/1.2 Georgia,serif;margin:.65rem 0}.contact-band p{color:#d5e7ea;margin:0}.contact-actions{margin:0}.site-footer{background:#0b283b;color:#c4d6dd;padding:4rem clamp(1.5rem,7vw,8rem) 1.5rem}.footer-main{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:3rem;padding-bottom:3.5rem}.footer-brand{font-size:1.3rem;letter-spacing:.18em;color:white;font-weight:800}.footer-brand span{display:block;font-size:.7rem;letter-spacing:.26em;font-weight:500}.footer-main p{max-width:290px;font-size:.88rem}.footer-main h3{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;color:#a5d6d5;margin:0 0 1rem}.footer-main a{display:block;text-decoration:none;font-size:.87rem;margin:.55rem 0}.footer-bottom{border-top:1px solid #ffffff25;display:flex;justify-content:space-between;gap:1rem;padding-top:1.3rem;font-size:.78rem}.footer-bottom a{text-decoration:none}@media(max-width:1180px){.desktop-nav{display:none}.menu-toggle{display:block}.header-call{margin-left:auto}#meet-the-team .card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#instructions-facts-and-common-questions .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:800px){.quick-info{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-info>div:nth-child(3){border-left:0;padding-left:0}.welcome-columns{grid-template-columns:1fr}.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-band{display:block}.contact-actions{margin-top:1.8rem}.footer-main{grid-template-columns:1fr 1fr}.footer-main>div:first-child{grid-column:1/-1}}@media(max-width:560px){.alert-inner{padding:.65rem 2.5rem .65rem .8rem;display:block;font-size:.7rem}.alert-inner a{display:block}.alert-separator{display:none}.site-header{height:70px;padding:0 1.2rem}.header-call{display:none}.mobile-nav{top:70px}.hero{min-height:600px;padding:4rem 1.5rem 5.5rem}.hero h1{font-size:clamp(2.55rem,10vw,3.6rem)}.hero-highlights{margin-top:2.5rem;gap:.5rem 1rem}.hero-decoration{width:90vw;right:-45%;top:25%}.scroll-cue{left:1.5rem}.quick-info{gap:1rem;padding:1.3rem}.quick-info>div{padding-left:0;border:0}.quick-info strong,.quick-info a{font-size:.75rem}.content-section{padding:4rem 1.4rem}.card-grid,#patients-and-referring-doctors .card-grid,#meet-the-team .card-grid,#instructions-facts-and-common-questions .card-grid{grid-template-columns:1fr}.info-card{padding:1.4rem}.contact-band{padding:3.5rem 1.4rem}.footer-main{grid-template-columns:1fr;gap:1.5rem}.footer-main>div:first-child{grid-column:auto}.footer-bottom{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.info-card{transition:none}}
 
-<style> /*reset*/
-*,*::before,*::after{box-sizing:border-box}
 
-html{line-height:1.332;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif}
-body{margin:0}
-
-b,strong{font-weight:bolder}
-pre,code,kbd,samp{font-size:1em;font-family:monospace,monospace}
-small{font-size:80%}
-progress{vertical-align:baseline}
-
-sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}
-sub{bottom:-0.25em}
-sup{top:-0.5em}
-
-/*vendor specific*/
-html{-webkit-text-size-adjust:100%}
-button,[type=button],[type=reset],[type=submit]{-webkit-appearance:button}
-[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}
-[type=search]{-webkit-appearance:textfield;outline-offset:-2px}
-[type=search]::-webkit-search-decoration{-webkit-appearance:none}
-::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}
-
-/*main*/
-html{background-color:blue; height:100lvh; margin:0}
-body{background-color:red; height:100svh; margin:0; overflow:hidden; overscroll-behvior:none; display:flex; flex-direction:column}
-main{background-color:green; flex:1; min-height:0; overflow-y:auto; overscroll-behavior-y:contain; display:flex; flex-direction:column}
-
-main > *{flex:1; min-height:0}
+.info-card p{font-size:.9rem;line-height:1.7;color:#536d7a}.card-link{display:inline-block;margin-top:.7rem;color:#146c78;font-size:.88rem;font-weight:700;text-decoration:underline}.resource-item a{text-decoration:underline;text-underline-offset:3px}.resource-item a:hover{color:#146c78}
 </style>
-
-</head>
-
-<body> <!--https://www.w3schools.com/html/html5_semantic_elements.asp-->
-<main>
-
-<header>
-	header
-</header>
-
-<nav>
-	banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />banderole<br />
-</nav>
-
-<footer>
-	footer
-	<nav>
-		overlay
-	</nav>
-	footer
-	<span id="clock"></span>
-</footer>
-
+<style>
+/* Meet the Team portrait cards */
+#meet-the-team .info-card{overflow:hidden;padding:0 0 1.4rem;min-height:0}
+#meet-the-team .team-photo-placeholder{width:100%;aspect-ratio:4/5;background:#e7ecee;border-bottom:1px solid #dce4e6;display:flex;align-items:center;justify-content:center;color:#70818b;font-size:.82rem;text-align:center;padding:1rem}
+#meet-the-team .info-card h3,#meet-the-team .info-card p{margin-left:1.1rem;margin-right:1.1rem}
+#meet-the-team .info-card h3{margin-top:1.2rem}
+#meet-the-team .info-card p{font-size:.84rem}
+</style><style>/* Team photos below descriptions */
+#meet-the-team .info-card{padding:1.4rem 0 0;display:flex;flex-direction:column}
+#meet-the-team .info-card:before{margin-left:1.1rem}
+#meet-the-team .info-card p{flex:1}
+#meet-the-team .team-photo-placeholder{margin-top:1.1rem}
+</style><style>/* Meet the Team: three cards on the first row, two centered on the second */
+@media (min-width:801px){
+ #meet-the-team .card-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:1.25rem}
+ #meet-the-team .info-card{grid-column:span 2}
+ #meet-the-team .info-card:nth-child(4){grid-column:2 / span 2}
+ #meet-the-team .info-card:nth-child(5){grid-column:4 / span 2}
+}
+</style><style>/* Smaller team photo slots beneath the biographies */
+#meet-the-team .team-photo-placeholder{
+  width:70%;
+  aspect-ratio:4 / 3;
+  margin:1rem auto 0;
+  border:1px solid #dce4e6;
+  border-radius:6px;
+  font-size:.76rem;
+}
+#meet-the-team .info-card{padding-bottom:1.25rem}
+</style><style>.footer-main .footer-hours-heading{margin:1.4rem 0 .45rem}.footer-main .footer-hours{margin:0;color:#c4d6dd;font-size:.87rem;line-height:1.75}</style><style>.footer-main .footer-hours{margin:.45rem 0 0;font-size:.84rem;line-height:1.55}.footer-main > div:last-child > a{margin:.35rem 0}</style><style>@media(min-width:801px){.footer-main{grid-template-columns:1.4fr .75fr 2fr}}.footer-contact-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:1.5rem;align-items:start}.footer-contact-grid a{display:block;margin:0 0 .4rem;font-size:.87rem;line-height:1.6}.footer-contact-grid .footer-hours{margin:.6rem 0 0}@media(max-width:560px){.footer-contact-grid{grid-template-columns:1fr;gap:1rem}}</style><style>/* Subtle team-section emphasis, coordinated with the existing navy and teal palette */
+#meet-the-team{background:linear-gradient(145deg,#eaf3f2 0%,#f0f6f4 55%,#e6f0f0 100%);border-top:1px solid #d5e5e3;border-bottom:1px solid #d5e5e3}
+#meet-the-team .info-card{background:#fff;border-color:#d4e2e2;box-shadow:0 9px 26px rgba(16,47,71,.08)}
+</style><style>/* Consistent alternating section backgrounds */
+#welcome-to-svetcov-endo,
+#meet-the-team,
+#instructions-facts-and-common-questions{background:var(--cream);border-top:0;border-bottom:0}
+#patients-and-referring-doctors,
+#treatments-and-procedures{background:#fff}
+</style></head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="top-alert" id="top-alert"><div class="alert-inner"><span><strong>Emergency endodontic care available</strong><span class="alert-separator"> · </span>Serving Queens &amp; Long Island</span><a href="tel:+17184799400">Call (718) 479-9400 <span aria-hidden="true">↗</span></a><button aria-label="Dismiss emergency banner" id="dismiss-alert" type="button">×</button></div></div>
+<header class="site-header"><a aria-label="Svetcov Endodontics home" class="brand" href="#top"><span aria-hidden="true" class="brand-mark">S</span><span><strong>SVETCOV</strong><small>ENDODONTICS</small></span></a><nav aria-label="Main navigation" class="desktop-nav"><a href="#welcome-to-svetcov-endo">Welcome</a><a href="#patients-and-referring-doctors">Patients &amp; Doctors</a><a href="#meet-the-team">Our Team</a><a href="#treatments-and-procedures">Treatments &amp; Procedures</a><a href="#instructions-facts-and-common-questions">Resources</a></nav><a class="header-call" href="tel:+17184799400">Call the office <span aria-hidden="true">↗</span></a><button aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menu-toggle" type="button"><span></span><span></span><span></span></button></header>
+<nav aria-label="Mobile navigation" class="mobile-nav" hidden="" id="mobile-nav"><a href="#welcome-to-svetcov-endo">Welcome</a><a href="#patients-and-referring-doctors">Patients &amp; Doctors</a><a href="#meet-the-team">Our Team</a><a href="#treatments-and-procedures">Treatments &amp; Procedures</a><a href="#instructions-facts-and-common-questions">Resources</a><a href="tel:+17184799400">Call (718) 479-9400</a></nav>
+<main id="main-content">
+<section class="hero" id="top"><div class="hero-inner"><div class="hero-eyebrow"><span class="eyebrow-line"></span> SPECIALIZED ENDODONTIC CARE · OAKLAND GARDENS, NY</div><h1>Preserving your smile.<br/><em>Saving your natural teeth.</em></h1><p class="hero-description">Modern root canal therapy and microsurgical endodontics delivered with precision, comfort, and compassion in Queens and Long Island.</p><div class="hero-actions"><a class="btn btn-light" href="mailto:info@svetcovendo.com?subject=Appointment%20request">Request an appointment <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="tel:+17184799400">Call (718) 479-9400</a></div><div class="hero-highlights"><span>Root canal therapy</span><span>Endodontic microsurgery</span><span>Emergency care</span></div></div><div aria-hidden="true" class="hero-decoration tooth-sketch"><svg fill="none" stroke="#d7f5f2" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" viewbox="0 0 500 600" xmlns="http://www.w3.org/2000/svg"><path d="M250 90 C196 54 116 55 82 112 C47 171 69 246 101 308 C125 353 132 405 149 467 C161 512 177 540 203 533 C231 525 221 435 250 390 C279 435 269 525 297 533 C323 540 339 512 351 467 C368 405 375 353 399 308 C431 246 453 171 418 112 C384 55 304 54 250 90 Z"></path><path d="M250 90 C276 114 303 132 337 132" opacity=".55"></path><path d="M116 164 C110 203 128 246 151 284" opacity=".45"></path><path d="M384 164 C390 203 372 246 349 284" opacity=".45"></path><path d="M183 340 C200 382 201 430 203 469 M317 340 C300 382 299 430 297 469" opacity=".35"></path></svg></div><a class="scroll-cue" href="#welcome-to-svetcov-endo">EXPLORE OUR PRACTICE <span aria-hidden="true">↓</span></a></section>
+<div class="quick-info"><div><span class="info-label">OFFICE HOURS</span><strong>Mon, Tue, Thu: 9–4:30 <span>·</span> Wed: 9–1</strong></div><div><span class="info-label">PHONE</span><a href="tel:+17184799400">(718) 479-9400</a></div><div><span class="info-label">EMAIL</span><a href="mailto:info@svetcovendo.com">info@svetcovendo.com</a></div><div><span class="info-label">FAX</span><a href="tel:+17184798084">(718) 479-8084</a></div></div>
+<section class="content-section" id="welcome-to-svetcov-endo">
+<header class="section-heading"><h2>Welcome to Svetcov Endodontics</h2><p class="section-subtitle">A Practice Limited to Microendodontics and Microsurgery</p></header>
+<div class="welcome-columns">
+<article class="prose-panel"><h3>Introduction</h3>
+<p>At Svetcov Endodontics, our focus is straightforward: exceptional specialty care, clear communication, and a comfortable experience from your first call through follow-up.</p>
+<p>Drs. Steven D. Svetcov and Spencer A. Svetcov combine advanced equipment and endodontic techniques with attentive, individualized care for adults and children. We understand that dental treatment can cause anxiety and offer options such as nitrous oxide and general anesthesia when appropriate. Our team is committed to clinical excellence and treating every patient with respect.</p>
+</article>
+<article class="prose-panel"><h3>We Save Teeth</h3>
+<p>Saving natural teeth is at the heart of our practice. We provide root canal therapy, retreatment, vital pulp therapy, and endodontic microsurgery, with treatment recommendations based on your individual needs.</p>
+<p>We want you to understand your options and feel prepared for treatment. Explore the resources below, or contact our office with questions about your care.</p>
+</article>
+</div>
+<div class="section-actions"><a class="btn btn-primary" href="tel:+17184799400">Call our office <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="mailto:info@svetcovendo.com?subject=Appointment%20request">Request an appointment</a></div>
+</section><section class="content-section" id="patients-and-referring-doctors">
+<header class="section-heading"><h2>Patients and Referring Doctors</h2><p class="section-subtitle">Resources for patients and dental professionals</p></header>
+<div class="card-grid">
+<article class="info-card"><h3>New Patients</h3><p>Find registration details and the referral information needed before your visit. Contact our office if you need help preparing.</p><ul>
+<li class="resource-item"><a href="https://mysecurepractice.com/Truform/0ba543e5-8a55-41f0-8a4c-cc263eb99335/Submission/Create" rel="noopener noreferrer" target="_blank">Patient Registration</a></li>
+<li class="resource-item"><a href="https://mysecurepractice.com/Truform/edb0963a-8555-45bb-a88e-b08802c44fd1/Submission/Create" rel="noopener noreferrer" target="_blank">Referral Form</a></li>
+<li class="resource-item"><a href="https://patportal.net/SvetcovEndodontics/" rel="noopener noreferrer" target="_blank">Existing Patients Login Portal</a></li></ul></article>
+<article class="info-card"><h3>For Referring Doctors</h3><p>Access our secure referral form and clinical resources to support endodontic evaluation and treatment planning.</p><ul>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/referring-doctors/colleagues-for-excellence-newsletter/">Colleagues for Excellence Newsletter</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/referring-doctors/endodontic-case-assessment/">Endodontic Case Assessment</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/referring-doctors/treatment-planning-options/">Treatment Planning Options</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/referring-doctors/considerations-for-regenerative-procedures/">Regenerative Procedures</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/referring-doctors/links-of-interest/">Links of Interest</a></li>
+</ul></article>
+</div>
+</section><section class="content-section" id="meet-the-team">
+<header class="section-heading"><h2>Meet the Team</h2><p class="section-subtitle">The people behind your care</p></header>
+<div class="card-grid">
+<article class="info-card"><h3>Dr. Steven Svetcov</h3><p>Dr. Steven D. Svetcov, DDS, has practiced endodontics for more than 20 years. He earned his dental degree at Stony Brook University and completed specialty training at Nassau County Medical Centre.</p><div aria-label="Photo placeholder for Dr. Steven Svetcov" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
+<article class="info-card"><h3>Dr. Spencer Svetcov</h3><p>Dr. Spencer A. Svetcov, DDS, provides specialized endodontic care alongside Dr. Steven Svetcov, with a focus on preserving natural teeth.</p><div aria-label="Photo placeholder for Dr. Spencer Svetcov" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
+<article class="info-card"><h3>Iris Dino</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p><div aria-label="Photo placeholder for Iris Dino" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
+<article class="info-card"><h3>Lisa Lawrence</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p><div aria-label="Photo placeholder for Lisa Lawrence" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
+<article class="info-card"><h3>Ingrid Acosta</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p><div aria-label="Photo placeholder for Ingrid Acosta" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
+</div>
+</section><section class="content-section" id="treatments-and-procedures">
+<header class="section-heading"><h2>Treatments and Procedures</h2><p class="section-subtitle">Specialized care focused on preserving natural teeth</p></header>
+<div class="card-grid">
+<article class="info-card"><h3>Root Canal Therapy</h3><p>Root canal treatment removes inflamed or infected tissue from inside a tooth, then cleans and seals the canals to help preserve the natural tooth.</p><a class="card-link" href="https://www.svetcovendodontics.com/procedures/root-canal-therapy/">Learn more →</a></article>
+<article class="info-card"><h3>Endodontic Retreatment</h3><p>If a previously treated tooth does not heal as expected or develops new symptoms, retreatment may provide another opportunity to save it.</p><a class="card-link" href="https://www.svetcovendodontics.com/procedures/endodontic-retreatment/">Learn more →</a></article>
+<article class="info-card"><h3>Apicoectomy</h3><p>An apicoectomy is a microsurgical procedure that treats infection around a root tip when conventional treatment may not be enough.</p><a class="card-link" href="https://www.svetcovendodontics.com/procedures/apicoectomy/">Learn more →</a></article>
+<article class="info-card"><h3>Fractured Teeth</h3><p>Cracks and fractures can cause pain when chewing or sensitivity to temperature. An examination helps determine whether the tooth can be saved.</p><a class="card-link" href="https://www.svetcovendodontics.com/procedures/fractured-teeth/">Learn more →</a></article>
+<article class="info-card"><h3>Traumatic Injuries</h3><p>A knocked-out, displaced, or injured tooth needs prompt evaluation. Timely treatment can improve the chance of preserving it.</p><a class="card-link" href="https://www.svetcovendodontics.com/procedures/traumatic-injuries/">Learn more →</a></article>
+<article class="info-card"><h3>Emergency Endodontic Care</h3><p>Severe tooth pain, swelling, or dental injury should be assessed promptly. Call our office to discuss your symptoms and appointment availability.</p><a class="card-link" href="https://www.svetcovendodontics.com/contact-us/">Learn more →</a></article>
+</div>
+</section><section class="content-section" id="instructions-facts-and-common-questions">
+<header class="section-heading"><h2>Instructions, Facts and Common Questions</h2><p class="section-subtitle">Information to help you prepare and understand your care</p></header>
+<div class="card-grid">
+<article class="info-card"><h3>Understanding Endodontics</h3><p>Learn why endodontic care can save natural teeth and find answers to common questions about pain and treatment.</p><ul>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/why-choose-an-endodontist/">What Is Endodontics</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/tooth-saving-tips/">Tooth Saving Tips</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/endodontic-faq/">Myths About Root Canals</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/tooth-pain/">Tooth Pain</a></li>
+</ul></article>
+<article class="info-card"><h3>Care and Technology</h3><p>Explore the technology and comfort options used to tailor care to individual patient needs.</p><ul>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/advanced-technology/">Advanced Technology</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/sedation-dentistry/">Sedation Dentistry</a></li>
+</ul></article>
+<article class="info-card"><h3>Patient Instructions</h3><p>Review guidance for preparing for your appointment and caring for your tooth afterward. Follow instructions specific to your treatment.</p><ul>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/instructions/before-endodontic-treatment/">Before Treatment</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/instructions/general-instructions/">General Instructions</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/instructions/after-treatment/">After Treatment</a></li>
+</ul></article>
+<article class="info-card"><h3>Policies</h3><p>Read information about payment and insurance before your appointment; call for questions about your coverage.</p><ul>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/financial-policy/">Financial Policy</a></li>
+<li class="resource-item"><a href="https://www.svetcovendodontics.com/patient-information/insurance-information/">Insurance Information</a></li>
+</ul></article>
+</div>
+</section>
+<section class="contact-band"><div><span class="kicker">WE'RE HERE TO HELP</span><h2>Have questions about your care?</h2><p>Our office can help you take the next step.</p></div><div class="contact-actions"><a class="btn btn-light" href="tel:+17184799400">Call (718) 479-9400 <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="mailto:info@svetcovendo.com">Send us an email</a></div></section>
 </main>
+<footer class="site-footer"><div class="footer-main"><div><div class="footer-brand">SVETCOV <span>ENDODONTICS</span></div><p>Specialized endodontic care in Oakland Gardens, Queens, focused on preserving your smile and saving your natural teeth. Providing modern root canal therapy and endodontic microsurgery for patients throughout Queens and Long Island.</p></div><div><h3>Explore</h3><a href="#welcome-to-svetcov-endo">Welcome</a><a href="#patients-and-referring-doctors">Patients &amp; Doctors</a><a href="#meet-the-team">Our Team</a><a href="#treatments-and-procedures">Treatments &amp; Procedures</a><a href="#instructions-facts-and-common-questions">Resources</a></div><div><h3>Visit &amp; Contact</h3><div class="footer-contact-grid"><div class="footer-visit-details"><a href="https://www.google.com/maps/search/?api=1&amp;query=20906+Union+Tpke+Oakland+Gardens+NY+11364" rel="noopener noreferrer" target="_blank">20906 Union Tpke<br/>Oakland Gardens, NY 11364</a><p class="footer-hours">Mon, Tue &amp; Thu: 9 AM–4:30 PM<br/>Wed: 9 AM–1 PM</p></div><div class="footer-contact-details"><a href="tel:+17184799400">Phone: (718) 479-9400</a><a href="tel:+17184798084">Fax: (718) 479-8084</a><a href="mailto:info@svetcovendo.com">Email: info@svetcovendo.com</a></div></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> Svetcov Endodontics. All rights reserved.</span><a href="#top">Back to top ↑</a></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();const toggle=document.getElementById('menu-toggle'),menu=document.getElementById('mobile-nav');toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));toggle.setAttribute('aria-label',open?'Open menu':'Close menu');menu.hidden=open;});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open menu');}));document.getElementById('dismiss-alert').addEventListener('click',()=>document.getElementById('top-alert').remove());</script>
 </body>
 </html>
