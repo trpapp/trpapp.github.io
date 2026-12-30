@@ -47,7 +47,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #48b5bd;outline-offset:4p
 .btn-outline{border:1px solid #93abb5;color:var(--navy)}
 .hero-highlights{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin-top:3.6rem;color:#d5e8eb;font-size:.8rem}
 .hero-highlights span:before{content:'✓';color:#9bd5c7;margin-right:.6rem}
-.hero-decoration{position:absolute;right:2%;top:0;width:min(42vw,560px);height:100%;opacity:.22;pointer-events:none}
+.hero-decoration{position:absolute;right:2%;top:0;width:min(42vw,560px);height:100%;opacity:.48;pointer-events:none}
 .tooth-sketch svg{width:100%;height:100%;object-fit:contain}
 .ring{position:absolute;border:1px solid #d7f5f2;border-radius:50%;inset:0}
 .ring-two{inset:13%}
@@ -163,17 +163,31 @@ a:focus-visible,button:focus-visible{outline:3px solid #48b5bd;outline-offset:4p
 #meet-the-team .info-card p{flex:1}
 #meet-the-team .team-photo-placeholder{margin-top:1.1rem}
 
-/* Meet the Team: three cards on the first row, two centered on the second */
-@media (min-width:801px){
- #meet-the-team .card-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:1.25rem}
- #meet-the-team .info-card{grid-column:span 2}
- #meet-the-team .info-card:nth-child(4){grid-column:2 / span 2}
- #meet-the-team .info-card:nth-child(5){grid-column:4 / span 2}
+/* Responsive team layout: two doctors first, three staff second. */
+@media (min-width:561px){
+  #meet-the-team .card-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.25rem}
+  #meet-the-team .info-card{grid-column:span 2;min-width:0}
+  #meet-the-team .info-card:nth-child(1){grid-column:1 / span 3;grid-row:1}
+  #meet-the-team .info-card:nth-child(2){grid-column:4 / span 3;grid-row:1}
+  #meet-the-team .info-card:nth-child(3){grid-column:1 / span 2;grid-row:2}
+  #meet-the-team .info-card:nth-child(4){grid-column:3 / span 2;grid-row:2}
+  #meet-the-team .info-card:nth-child(5){grid-column:5 / span 2;grid-row:2}
 }
-
+@media (max-width:560px){
+  #meet-the-team .card-grid{grid-template-columns:minmax(0,1fr)}
+  #meet-the-team .info-card{grid-column:auto}
+}
+/* More compact team section and cards */
+#meet-the-team{padding-top:clamp(3rem,5vw,5rem);padding-bottom:clamp(3rem,5vw,5rem)}
+#meet-the-team .section-heading{margin-bottom:1.75rem}
+#meet-the-team .card-grid{row-gap:1rem}
+#meet-the-team .info-card{padding-top:1rem;padding-bottom:.9rem}
+#meet-the-team .info-card h3{margin-top:.65rem;margin-bottom:.4rem}
+#meet-the-team .info-card p{margin-top:.35rem;margin-bottom:.5rem;line-height:1.55}
+#meet-the-team .info-card:before{margin-bottom:.65rem}
 /* Smaller team photo slots beneath the biographies */
-#meet-the-team .team-photo-placeholder{width:70%;aspect-ratio:4 / 3;margin:1rem auto 0;border:1px solid #dce4e6;border-radius:6px;font-size:.76rem}
-#meet-the-team .info-card{padding-bottom:1.25rem}
+#meet-the-team .team-photo-placeholder{width:62%;aspect-ratio:3 / 2;margin:.6rem auto 0;border:1px solid #dce4e6;border-radius:6px;font-size:.76rem}
+#meet-the-team .info-card{padding-bottom:.9rem}
 .footer-main .footer-hours-heading{margin:1.4rem 0 .45rem}
 .footer-main .footer-hours{margin:0;color:#c4d6dd;font-size:.87rem;line-height:1.75}
 .footer-main .footer-hours{margin:.45rem 0 0;font-size:.84rem;line-height:1.55}
@@ -205,17 +219,17 @@ a:focus-visible,button:focus-visible{outline:3px solid #48b5bd;outline-offset:4p
 <nav aria-label="Mobile navigation" class="mobile-nav" hidden="" id="mobile-nav"><a href="#welcome-to-svetcov-endo">Welcome</a><a href="#patients-and-referring-doctors">Patients &amp; Doctors</a><a href="#meet-the-team">Our Team</a><a href="#treatments-and-procedures">Treatments &amp; Procedures</a><a href="#instructions-facts-and-common-questions">Resources</a><a href="tel:+17184799400">Call (718) 479-9400</a></nav>
 
 <main id="main-content">
-<section class="hero" id="top"><div class="hero-inner"><div class="hero-eyebrow"><span class="eyebrow-line"></span> SPECIALIZED ENDODONTIC CARE · OAKLAND GARDENS, NY</div><h1>Our Passion Is<br/><em>Saving Teeth</em></h1><p class="hero-description">Modern root canal therapy and microsurgical endodontics delivered with precision, comfort, and compassion.</p><div class="hero-actions"><a class="btn btn-light" href="mailto:info@svetcovendo.com?subject=Appointment%20request">Request an appointment <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="tel:+17184799400">Call (718) 479-9400</a></div><div class="hero-highlights"><span>Root canal therapy</span><span>Endodontic microsurgery</span><span>Emergency care</span></div></div><div aria-hidden="true" class="hero-decoration tooth-sketch"><svg fill="none" stroke="#d7f5f2" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" viewbox="0 0 500 600" xmlns="http://www.w3.org/2000/svg"><path d="M250 90 C196 54 116 55 82 112 C47 171 69 246 101 308 C125 353 132 405 149 467 C161 512 177 540 203 533 C231 525 221 435 250 390 C279 435 269 525 297 533 C323 540 339 512 351 467 C368 405 375 353 399 308 C431 246 453 171 418 112 C384 55 304 54 250 90 Z"></path><path d="M250 90 C276 114 303 132 337 132" opacity=".55"></path><path d="M116 164 C110 203 128 246 151 284" opacity=".45"></path><path d="M384 164 C390 203 372 246 349 284" opacity=".45"></path><path d="M183 340 C200 382 201 430 203 469 M317 340 C300 382 299 430 297 469" opacity=".35"></path></svg></div><a class="scroll-cue" href="#welcome-to-svetcov-endo">EXPLORE OUR PRACTICE <span aria-hidden="true">↓</span></a></section>
-<div class="quick-info"><div><span class="info-label">OFFICE HOURS</span><strong>Mon, Tue, Thu 9–4:30 Wed 9–1</strong></div><div><span class="info-label">PHONE</span><a href="tel:+17184799400">(718) 479-9400</a></div><div><span class="info-label">EMAIL</span><a href="mailto:info@svetcovendo.com">info@svetcovendo.com</a></div><div><span class="info-label">FAX</span><a href="tel:+17184798084">(718) 479-8084</a></div></div>
+<section class="hero" id="top"><div class="hero-inner"><div class="hero-eyebrow"><span class="eyebrow-line"></span> SPECIALIZED ENDODONTIC CARE · OAKLAND GARDENS, NY</div><h1>Our Passion Is<br/><em>Saving Teeth</em></h1><p class="hero-description">Modern root canal therapy and microsurgical endodontics delivered with precision, comfort, and compassion.</p><div class="hero-actions"><a class="btn btn-light" href="mailto:info@svetcovendo.com?subject=Appointment%20request">Request an appointment <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="tel:+17184799400">Call (718) 479-9400</a></div><div class="hero-highlights"><span>Root canal therapy</span><span>Pediatric endodontics</span><span>Endodontic microsurgery</span><span>Emergency care</span></div></div><div aria-hidden="true" class="hero-decoration tooth-sketch"><svg fill="none" stroke="#d7f5f2" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" viewbox="0 0 500 600" xmlns="http://www.w3.org/2000/svg"><path d="M250 90 C196 54 116 55 82 112 C47 171 69 246 101 308 C125 353 132 405 149 467 C161 512 177 540 203 533 C231 525 221 435 250 390 C279 435 269 525 297 533 C323 540 339 512 351 467 C368 405 375 353 399 308 C431 246 453 171 418 112 C384 55 304 54 250 90 Z"></path><path d="M250 90 C276 114 303 132 337 132" opacity=".55"></path><path d="M116 164 C110 203 128 246 151 284" opacity=".45"></path><path d="M384 164 C390 203 372 246 349 284" opacity=".45"></path><path d="M183 340 C200 382 201 430 203 469 M317 340 C300 382 299 430 297 469" opacity=".35"></path></svg></div><a class="scroll-cue" href="#welcome-to-svetcov-endo">EXPLORE OUR PRACTICE <span aria-hidden="true">↓</span></a></section>
+<div class="quick-info"><div><span class="info-label">HOURS</span><strong>Mon–Thu 9–4:30 Fri 9–12</strong></div><div><span class="info-label">PHONE</span><a href="tel:+17184799400">(718) 479-9400</a></div><div><span class="info-label">EMAIL</span><a href="mailto:info@svetcovendo.com">info@svetcovendo.com</a></div><div><span class="info-label">FAX</span><a href="tel:+17184798084">(718) 479-8084</a></div></div>
 <section class="content-section" id="welcome-to-svetcov-endo">
 <header class="section-heading"><h2>Welcome to Svetcov Endodontics</h2><p class="section-subtitle">A Practice Limited to Microendodontics and Microsurgery</p></header>
 <div class="welcome-columns">
 <article class="prose-panel"><h3>Introduction</h3>
 <p>At Svetcov Endodontics, our focus is straightforward: exceptional specialty care, clear communication, and a comfortable experience from your first call through follow-up.</p>
-<p>Drs. Steven D. Svetcov and Spencer A. Svetcov combine advanced equipment and endodontic techniques with attentive, individualized care for adults and children. We understand that dental treatment can cause anxiety and offer options such as nitrous oxide and general anesthesia when appropriate. Our team is committed to clinical excellence and treating every patient with respect.</p>
+<p>Drs. Steven D. Svetcov and Spencer A. Svetcov combine advanced equipment and endodontic techniques with attentive, individualized care for adults and children. Our practice also focuses on pediatric endodontics, providing specialized evaluation and tooth-saving treatment for younger patients, including children with developing permanent teeth. We understand that dental treatment can cause anxiety and offer options such as nitrous oxide and general anesthesia when appropriate. Our team is committed to clinical excellence and treating every patient with respect.</p>
 </article>
 <article class="prose-panel"><h3>We Save Teeth</h3>
-<p>Saving natural teeth is at the heart of our practice. We provide root canal therapy, retreatment, vital pulp therapy, and endodontic microsurgery, with treatment recommendations based on your individual needs.</p>
+<p>Saving natural teeth is at the heart of our practice. We provide root canal therapy, retreatment, vital pulp therapy, pediatric endodontic care, and endodontic microsurgery, with treatment recommendations based on each patient’s individual needs.</p>
 <p>We want you to understand your options and feel prepared for treatment. Explore the resources below, or contact our office with questions about your care.</p>
 </article>
 </div>
@@ -224,9 +238,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #48b5bd;outline-offset:4p
 <header class="section-heading"><h2>Patients and Referring Doctors</h2><p class="section-subtitle">Resources for patients and dental professionals</p></header>
 <div class="card-grid">
 <article class="info-card"><h3>New Patients</h3><p>Find registration details and the referral information needed before your visit. Contact our office if you need help preparing.</p><ul>
+<li class="resource-item"><a href="https://patportal.net/SvetcovEndodontics/" rel="noopener noreferrer" target="_blank">Login Portal</a></li>
 <li class="resource-item"><a href="https://mysecurepractice.com/Truform/0ba543e5-8a55-41f0-8a4c-cc263eb99335/Submission/Create" rel="noopener noreferrer" target="_blank">Patient Registration</a></li>
-<li class="resource-item"><a href="https://mysecurepractice.com/Truform/edb0963a-8555-45bb-a88e-b08802c44fd1/Submission/Create" rel="noopener noreferrer" target="_blank">Referral Form</a></li>
-<li class="resource-item"><a href="https://patportal.net/SvetcovEndodontics/" rel="noopener noreferrer" target="_blank">Login Portal</a></li></ul></article>
+<li class="resource-item"><a href="https://mysecurepractice.com/Truform/edb0963a-8555-45bb-a88e-b08802c44fd1/Submission/Create" rel="noopener noreferrer" target="_blank">Referral Form</a></li></ul></article>
 <article class="info-card"><h3>For Referring Doctors</h3><p>Access our secure referral form and clinical resources to support endodontic evaluation and treatment planning.</p><ul>
 <li class="resource-item"><a href="https://www.svetcovendodontics.com/referring-doctors/colleagues-for-excellence-newsletter/">Colleagues for Excellence Newsletter</a></li>
 <li class="resource-item"><a href="https://www.svetcovendodontics.com/referring-doctors/endodontic-case-assessment/">Endodontic Case Assessment</a></li>
@@ -240,9 +254,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #48b5bd;outline-offset:4p
 <div class="card-grid">
 <article class="info-card"><h3>Dr. Steven Svetcov</h3><p>Dr. Steven D. Svetcov, DDS, has practiced endodontics for more than 20 years. He earned his dental degree at Stony Brook University and completed specialty training at Nassau County Medical Centre.</p><div aria-label="Photo placeholder for Dr. Steven Svetcov" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
 <article class="info-card"><h3>Dr. Spencer Svetcov</h3><p>Dr. Spencer A. Svetcov, DDS, provides specialized endodontic care alongside Dr. Steven Svetcov, with a focus on preserving natural teeth.</p><div aria-label="Photo placeholder for Dr. Spencer Svetcov" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
-<article class="info-card"><h3>Iris Dino</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p><div aria-label="Photo placeholder for Iris Dino" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
-<article class="info-card"><h3>Lisa Lawrence</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p><div aria-label="Photo placeholder for Lisa Lawrence" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
-<article class="info-card"><h3>Ingrid Acosta</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p><div aria-label="Photo placeholder for Ingrid Acosta" class="team-photo-placeholder" role="img"><span>Photo coming soon</span></div></article>
+<article class="info-card"><h3>Iris Dino</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p></article>
+<article class="info-card"><h3>Lisa Lawrence</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p></article>
+<article class="info-card"><h3>Ingrid Acosta</h3><p>A member of the Svetcov Endodontics team who helps support your experience at the practice.</p></article>
 </div>
 </section><section class="content-section" id="treatments-and-procedures">
 <header class="section-heading"><h2>Treatments and Procedures</h2><p class="section-subtitle">Specialized care focused on preserving natural teeth</p></header>
@@ -281,7 +295,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #48b5bd;outline-offset:4p
 <section class="contact-band"><div><span class="kicker">WE'RE HERE TO HELP</span><h2>Have questions about your care?</h2><p>Our office can help you take the next step.</p></div><div class="contact-actions"><a class="btn btn-light" href="tel:+17184799400">Call (718) 479-9400 <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="mailto:info@svetcovendo.com">Send us an email</a></div></section>
 </main>
 
-<footer class="site-footer"><div class="footer-main"><div><div class="footer-brand">SVETCOV <span>ENDODONTICS</span></div><p>Specialized endodontic care in Oakland Gardens, NY - focused on preserving your smile, saving your natural teeth and providing modern root canal therapy and endodontic microsurgery for patients throughout Queens and Long Island.</p></div><div><h3>Explore</h3><a href="#welcome-to-svetcov-endo">Welcome</a><a href="#patients-and-referring-doctors">Patients &amp; Doctors</a><a href="#meet-the-team">Our Team</a><a href="#treatments-and-procedures">Treatments &amp; Procedures</a><a href="#instructions-facts-and-common-questions">Resources</a></div><div><h3>Visit &amp; Contact</h3><div class="footer-contact-grid"><div class="footer-visit-details"><a href="https://www.google.com/maps/search/?api=1&amp;query=20906+Union+Tpke+Oakland+Gardens+NY+11364" rel="noopener noreferrer" target="_blank">20906 Union Tpke<br/>Oakland Gardens, NY 11364</a><p class="footer-hours">Mon, Tue, Thu 9–4:30<br/>Wed 9–1</p></div><div class="footer-contact-details"><a href="tel:+17184799400">Phone: (718) 479-9400</a><a href="tel:+17184798084">Fax: (718) 479-8084</a><a href="mailto:info@svetcovendo.com">Email: info@svetcovendo.com</a></div></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> Svetcov Endodontics. All rights reserved.</span><a href="#top">Back to top ↑</a></div></footer>
+<footer class="site-footer"><div class="footer-main"><div><div class="footer-brand">SVETCOV <span>ENDODONTICS</span></div><p>Specialized endodontic care in Oakland Gardens, NY - focused on preserving your smile, saving your natural teeth and providing modern root canal therapy and endodontic microsurgery for patients throughout Queens and Long Island.</p></div><div><h3>Explore</h3><a href="#welcome-to-svetcov-endo">Welcome</a><a href="#patients-and-referring-doctors">Patients &amp; Doctors</a><a href="#meet-the-team">Our Team</a><a href="#treatments-and-procedures">Treatments &amp; Procedures</a><a href="#instructions-facts-and-common-questions">Resources</a></div><div><h3>Visit &amp; Contact</h3><div class="footer-contact-grid"><div class="footer-visit-details"><a href="https://www.google.com/maps/search/?api=1&amp;query=20906+Union+Tpke+Oakland+Gardens+NY+11364" rel="noopener noreferrer" target="_blank">20906 Union Tpke<br/>Oakland Gardens, NY 11364</a><p class="footer-hours">Mon–Thu 9–4:30<br/>Fri 9–12</p></div><div class="footer-contact-details"><a href="tel:+17184799400">Phone: (718) 479-9400</a><a href="tel:+17184798084">Fax: (718) 479-8084</a><a href="mailto:info@svetcovendo.com">Email: info@svetcovendo.com</a></div></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> Svetcov Endodontics. All rights reserved.</span><a href="#top">Back to top ↑</a></div></footer>
 
 <script>document.getElementById('year').textContent=new Date().getFullYear();const toggle=document.getElementById('menu-toggle'),menu=document.getElementById('mobile-nav');toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));toggle.setAttribute('aria-label',open?'Open menu':'Close menu');menu.hidden=open;});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open menu');}));document.getElementById('dismiss-alert').addEventListener('click',()=>document.getElementById('top-alert').remove());</script>
 </body> </html>
